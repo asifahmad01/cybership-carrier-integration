@@ -1,0 +1,11 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "250003",
+        "message": "Invalid Postal Code",
+        "location": "ShipTo.Address.PostalCode"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": {
+          "Code": "03",
+          "Name": "UPS Ground"
+        },
+        "TotalShipmentCharge": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "15.99"
+        },
+        "TimeInTransit": {
+          "BusinessDaysInTransit": "3",
+          "Pickup": {
+            "Date": "2025-02-19"
+          }
+        }
+      },
+      {
+        "Service": {
+          "Code": "07",
+          "Name": "UPS Express"
+        },
+        "TotalShipmentCharge": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "42.50"
+        },
+        "TimeInTransit": {
+          "BusinessDaysInTransit": "1",
+          "Pickup": {
+            "Date": "2025-02-17"
+          }
+        }
+      }
+    ]
+  }
+}

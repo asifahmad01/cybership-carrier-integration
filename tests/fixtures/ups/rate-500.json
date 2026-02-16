@@ -1,0 +1,10 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "150000",
+        "message": "An unexpected system error has occurred"
+      }
+    ]
+  }
+}
